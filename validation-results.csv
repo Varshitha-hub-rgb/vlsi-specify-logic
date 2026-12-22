@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,"Normal valid input: reset=0, enable=1, input_a=1, input_b=1",output_y=1,output_y=1,PASS,See validation-log.txt: local Python validator accepted valid binary inputs and computed output_y=1.
+T02,"Synthetic missing-input case: input_a is blank; reset=0, enable=1, input_b=1",Reject missing required input_a,REJECT: missing required field 'input_a',PASS,See validation-log.txt: local Python validator rejected the blank required input before output evaluation.
+T03,"Synthetic constraint-violation case: reset=2, enable=1, input_a=1, input_b=1",Reject reset because allowed values are 0 or 1,REJECT: 'reset' must be 0 or 1; received 2,PASS,See validation-log.txt: local Python validator rejected reset=2 before output evaluation.

@@ -1,0 +1,21 @@
+Original-to-output workflow record
+====================================
+Original inputs supplied by the internship:
+- practice-data.csv (16 records)
+- validation-template.csv (3 validation slots)
+- data-dictionary.csv (field definitions)
+
+Processing:
+1. Kept the supplied input data conceptually unchanged; the files in this package are outputs, not replacements for originals.
+2. Derived Y = NOT reset AND enable AND input_a AND input_b from the 16 provided rows.
+3. Generated truth_table.csv for all 16 binary input combinations.
+4. Filled validation-results.csv with one normal case and two clearly labeled synthetic validation cases.
+5. Documented assumptions and limitations in README-report.md.
+
+Important:
+The missing-input and invalid-range "observed" results are observed outcomes of the documented validation policy in this submission, not results from a physical circuit or external simulator. If your internship requires execution evidence from a specific simulator/tool, run these cases there and replace/add the actual screenshots or logs.
+
+6. Executed validate_logic.py in a local Python environment.
+7. Saved the actual console output in validation-log.txt and updated validation-results.csv to refer to that evidence.
+
+The validation log is actual evidence of running the included Python validator. It is not evidence of FPGA or HDL simulator execution.
